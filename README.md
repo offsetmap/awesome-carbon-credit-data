@@ -43,6 +43,7 @@ Carbon credit data is scattered across a dozen registries, each with its own exp
 
 ## Parsers and code
 
+- [carbon-registry-skill](https://github.com/offsetmap/carbon-registry-skill) - Claude Code skill and plugin marketplace that answers issuance, retirement and project-count questions from the CC BY tables, with sources.
 - [carbon-credit-serial-parser](https://github.com/offsetmap/carbon-credit-serial-parser) - MIT-licensed parser for Verra and Gold Standard serial numbers (vintage, project ID, block range).
 - [offsets-db-data](https://github.com/carbonplan/offsets-db-data) - Python package that downloads and cleans registry exports for OffsetsDB.
 - [offsetmap-snippets](https://github.com/offsetmap/offsetmap-snippets) - Bookmarklet and Google Sheets snippets for looking up a project from its registry ID.
